@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GapWise</title>
+<meta name="claude:search" content="Company website for GapWise, a service that checks product documents against EU product security rules and returns a gap report. Visitors read how it works, open findings in a sample report, see the key dates and get in touch. Bold yellow landing page with an exploded drawing of a connected device. Also: marketing site, homepage, startup site.">
+<meta name="description" content="GapWise checks your product documents against the EU Cyber Resilience Act and shows you what is missing, with an optional audit by a security engineer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffcf33'/%3E%3Cpath d='M23.5 10A9.5 9.5 0 1 0 25.5 16' fill='none' stroke='%2317150f' stroke-width='5'/%3E%3Ccircle cx='25' cy='12.6' r='2.8' fill='%232340e8'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Head;src:url(fonts/head.woff2) format("woff2");font-weight:600 800;font-display:swap}
+@font-face{font-family:Body;src:url(fonts/body.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light;--y:#ffcf33;--ink:#17150f;--blue:#2340e8;--w:#fff;--soft:#f4f2ea;--mute:#5d594c;--line:#d8d4c5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--w);color:var(--ink);font:17px/1.55 Body,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Head,"Arial Narrow",Arial,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,4.6vw,60px);font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(32px,3.6vw,46px);font-weight:800}
+h3{font-size:24px;font-weight:700;line-height:1.15}
+p{margin:0;max-width:62ch;text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.blue :focus-visible{outline-color:var(--y)}
+.band{padding:clamp(52px,7vw,104px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.yel{background:var(--y)}.soft{background:var(--soft)}.blue{background:var(--blue);color:#fff}
+.lede{font-size:19px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:6px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn:hover{background:var(--blue);border-color:var(--blue)}
+.btn.o{background:none;color:var(--ink)}.btn.o:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+header{background:var(--y);padding:18px max(5vw,16px) 0}
+header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px}
+.logo{display:inline-flex;align-items:center;gap:9px;font:800 27px/1 Head,Arial,sans-serif;text-decoration:none;min-height:44px}
+.logo svg{width:32px;height:32px}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}
+nav a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+
+.hero{padding:clamp(20px,3vw,44px) max(5vw,16px) clamp(36px,5vw,72px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(24px,4vw,64px);align-items:center}
+figure{margin:0;position:relative}
+figure svg{display:block;width:100%;overflow:visible}
+figure b,figure span{display:block}
+.tag{position:absolute;left:67.5%;right:0;transform:translateY(-100%);padding-bottom:6px;font-size:clamp(13px,1.25vw,17px);line-height:1.2}
+.tag.gap{color:var(--blue)}
+figcaption{font-size:14px}
+
+.dates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(32px,4vw,56px)}
+.dates div{border-top:6px solid var(--ink);padding:20px 28px 0 0}
+.dates .next{border-color:var(--blue)}
+.dates time{display:block;font:800 clamp(34px,4.2vw,56px)/1 Head,Arial,sans-serif;margin-bottom:14px}
+.next time{color:var(--blue)}
+.dates p{margin-top:8px}
+.dates small{display:block;font-size:15px;color:var(--mute);margin-top:10px}
+
+.steps{list-style:none;padding:0;margin:clamp(32px,4vw,56px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.steps svg{display:block;width:100%;max-width:240px;margin-bottom:18px}
+.steps p{margin-top:8px}
+.docs{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 48px;border-top:2px solid var(--ink);padding-top:24px}
+.docs ul{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}
+.docs li{break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--line)}
+
+.rep{margin-top:clamp(28px,4vw,48px);background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 0 #d8d4c5,0 24px 48px -24px #17150f40}
+.rh{background:var(--ink);color:#fff;padding:24px clamp(16px,3vw,36px);display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:end}
+.rh p{color:#d9d5c6;font-size:15px;margin-top:4px}
+.fil{display:flex;flex-wrap:wrap;gap:8px}
+.fil button{font:600 16px/1 Body,Arial,sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:2px solid #77725f;background:none;color:#fff;cursor:pointer}
+.fil button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:var(--ink)}
+.rh :focus-visible{outline-color:#fff}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:104px minmax(0,1fr) 190px 20px;gap:4px 20px;align-items:center;padding:15px clamp(16px,3vw,36px)}
+summary::-webkit-details-marker{display:none}
+summary:hover{background:var(--soft)}
+summary b{font-size:18px;line-height:1.3}
+summary i{font-style:normal;font-size:15px;color:var(--mute)}
+summary svg{width:16px;transition:transform .15s}
+[open]>summary svg{transform:rotate(180deg)}
+.st{font-weight:700;font-size:15px;padding:4px 0;border-radius:4px;text-align:center;border:2px solid var(--ink)}
+.Missing{background:var(--blue);border-color:var(--blue);color:#fff}.Partly{background:var(--y);border-color:var(--y)}
+dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 40px;padding:4px clamp(16px,3vw,36px) 24px calc(clamp(16px,3vw,36px) + 124px)}
+dt{font-weight:700;font-size:15px}dd{margin:2px 0 0}
+.note{font-size:15px;color:var(--mute);margin-top:18px}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
+.cmp{margin-top:clamp(32px,4vw,56px)}
+.cmp>div{border-top:3px solid #fff;padding-top:20px}
+.cmp ul{margin:16px 0 0;padding:0;list-style:none}
+.cmp li{padding:10px 0;border-bottom:1px solid #ffffff55}
+.cmp h3{font-size:30px}
+
+.kit{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin:clamp(32px,4vw,52px) 0 0;padding:0;list-style:none}
+.kit li{font-weight:600;line-height:1.3}
+.kit svg{display:block;width:100%;background:var(--y);border-radius:8px;margin-bottom:12px}
+.faq{margin-top:clamp(48px,6vw,80px)}
+.faq h3{margin-bottom:8px}
+.faq>div{border-top:2px solid var(--ink);padding-top:18px}
+.faq{row-gap:36px}
+
+.mail{font:800 clamp(24px,3.3vw,42px)/1.1 Head,Arial,sans-serif;display:inline-block;margin-top:28px;text-decoration-thickness:3px;text-underline-offset:8px;overflow-wrap:anywhere}
+.mail:hover{color:var(--blue)}
+.ask{margin:0;padding:0;list-style:none}
+.ask li{padding:12px 0;border-bottom:2px solid var(--ink);font-size:18px}
+footer{background:var(--y);padding:0 max(5vw,16px) 32px}
+footer .in{border-top:2px solid var(--ink);padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;font-size:15px}
+
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}.kit{gap:12px}.kit li{font-size:15px}}
+@media(max-width:680px){
+.hero .in,.two,.docs,.dates{grid-template-columns:minmax(0,1fr)}
+.dates{gap:32px}nav{gap:0 18px}nav a{font-size:16px}
+.docs ul{columns:1}
+summary{grid-template-columns:92px minmax(0,1fr) 16px;gap:4px 14px}summary i{grid-column:2;grid-row:2}summary svg{grid-column:3;grid-row:1}
+dl{grid-template-columns:minmax(0,1fr);padding-left:16px}
+}
+@media(max-width:560px){nav a:last-child{display:none}.steps{grid-template-columns:minmax(0,1fr)}.steps svg{max-width:200px}.kit{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.kit li:last-child{grid-column:1/-1}.kit li:last-child svg{height:150px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M24.2 8A11.5 11.5 0 1 0 27.5 17H17" fill="none" stroke="#17150f" stroke-width="5"/><circle cx="27.6" cy="11.6" r="3" fill="#2340e8"/></svg>GapWise</a>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#report">Sample report</a><a href="#audit">Expert audit</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<section class="yel hero"><div class="in">
+<div>
+<h1>See what your product is missing for the EU’s new security rules</h1>
+<p class="lede">GapWise reads your product documents, checks them against the Cyber Resilience Act, and gives you a clear list of what to fix. If you want a second opinion, a security engineer audits the result.</p>
+<div class="row"><a class="btn" href="#contact">Talk to us</a><a class="btn o" href="#report">See a sample report</a></div>
+</div>
+<figure role="group" aria-label="Exploded drawing of a connected sensor. Three layers are present and one, the software parts list, is missing.">
+<svg viewBox="0 0 660 660" aria-hidden="true"><defs>
+<linearGradient id="w" x1="0" y1="1" x2="1" y2="0"><stop offset=".48" stop-color="#e9e6da"/><stop offset=".52" stop-color="#b9b5a5"/></linearGradient>
+<linearGradient id="k" x1="0" y1="1" x2="1" y2="0"><stop offset=".48" stop-color="#4a463a"/><stop offset=".52" stop-color="#2a271d"/></linearGradient>
+<pattern id="ht" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 0V14" stroke="#2340e8" stroke-width="3" opacity=".45"/></pattern></defs>
+<g transform="matrix(.866 .5 -.866 .5 212 424.0)"><rect x="6" y="-14" width="280" height="250" rx="40" fill="#e3ac0c"/></g>
+<path d="M40 132V494" stroke="#17150f" stroke-width="1.5" stroke-dasharray="3 7"/><path d="M384 132V494" stroke="#17150f" stroke-width="1.5" stroke-dasharray="3 7"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 420.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 418.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 416.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 414.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 412.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 410.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 408.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 406.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 404.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 402.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 400.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 398.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 396.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 394.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 392.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 390.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 388.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 386.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 384.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 382.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 380.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 378.0)"/><g transform="matrix(.866 .5 -.866 .5 212 376.0)"><rect width="236" height="236" rx="34" fill="#f6f4ec"/><rect x="16" y="16" width="204" height="204" rx="24" fill="#cfccbf"/><rect x="24" y="24" width="196" height="196" rx="20" fill="#e2dfd3"/><rect x="58" y="76" width="126" height="42" rx="21" fill="#17150f"/><rect x="58" y="76" width="92" height="42" rx="21" fill="#4a463a"/><rect x="58" y="134" width="126" height="42" rx="21" fill="#17150f"/><rect x="92" y="134" width="92" height="42" rx="21" fill="#4a463a"/></g><g transform="matrix(.866 .5 -.866 .5 212 266.0)"><rect width="236" height="236" rx="34" fill="none" stroke="#2340e8" stroke-width="3" stroke-dasharray="4 8" opacity=".6"/></g><g transform="matrix(.866 .5 -.866 .5 212 254.0)"><rect width="236" height="236" rx="34" fill="#2340e8" fill-opacity=".16"/><rect width="236" height="236" rx="34" fill="url(#ht)"/><rect width="236" height="236" rx="34" fill="none" stroke="#2340e8" stroke-width="5" stroke-dasharray="16 10"/></g><rect width="236" height="236" rx="34" fill="url(#k)" transform="matrix(.866 .5 -.866 .5 212 148.0)"/><rect width="236" height="236" rx="34" fill="url(#k)" transform="matrix(.866 .5 -.866 .5 212 146.0)"/><rect width="236" height="236" rx="34" fill="url(#k)" transform="matrix(.866 .5 -.866 .5 212 144.0)"/><rect width="236" height="236" rx="34" fill="url(#k)" transform="matrix(.866 .5 -.866 .5 212 142.0)"/><g transform="matrix(.866 .5 -.866 .5 212 140.0)"><rect width="236" height="236" rx="34" fill="#17150f"/><g fill="none" stroke="#8b8670" stroke-width="3"><path d="M96 60H150V30"/><path d="M96 78H176V52"/><path d="M60 104V150H34"/><path d="M78 104V176H50"/><path d="M150 130H112V96"/><path d="M168 176V206H120"/><path d="M186 176V214H100"/><path d="M150 158H100V200"/></g><circle cx="24" cy="24" r="8" fill="#ffcf33"/><circle cx="24" cy="24" r="4" fill="#17150f"/><circle cx="24" cy="212" r="8" fill="#ffcf33"/><circle cx="24" cy="212" r="4" fill="#17150f"/><circle cx="212" cy="24" r="8" fill="#ffcf33"/><circle cx="212" cy="24" r="4" fill="#17150f"/><circle cx="212" cy="212" r="8" fill="#ffcf33"/><circle cx="212" cy="212" r="4" fill="#17150f"/><rect x="44" y="44" width="54" height="62" rx="5" fill="#d9d5c6"/><rect x="50" y="50" width="42" height="50" rx="3" fill="#f6f4ec"/><rect x="146" y="124" width="62" height="5" fill="#d9d5c6"/><rect x="152" y="118" width="5" height="62" fill="#d9d5c6"/><rect x="146" y="135" width="62" height="5" fill="#d9d5c6"/><rect x="163" y="118" width="5" height="62" fill="#d9d5c6"/><rect x="146" y="146" width="62" height="5" fill="#d9d5c6"/><rect x="174" y="118" width="5" height="62" fill="#d9d5c6"/><rect x="146" y="157" width="62" height="5" fill="#d9d5c6"/><rect x="185" y="118" width="5" height="62" fill="#d9d5c6"/><rect x="146" y="168" width="62" height="5" fill="#d9d5c6"/><rect x="196" y="118" width="5" height="62" fill="#d9d5c6"/><rect x="152" y="124" width="50" height="50" rx="4" fill="#3a372c"/><circle cx="161" cy="133" r="3" fill="#ffcf33"/><rect x="150" y="22" width="40" height="14" rx="3" fill="#ffcf33"/><path d="M196 44v52M204 44v52" stroke="#ffcf33" stroke-width="4"/></g><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 40.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 38.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 36.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 34.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 32.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 30.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 28.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 26.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 24.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 22.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 20.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 18.0)"/><rect width="236" height="236" rx="34" fill="url(#w)" transform="matrix(.866 .5 -.866 .5 212 16.0)"/><g transform="matrix(.866 .5 -.866 .5 212 14.0)"><rect width="236" height="236" rx="34" fill="#f6f4ec"/><rect x="5" y="5" width="226" height="226" rx="30" fill="none" stroke="#fff" stroke-width="3"/><circle cx="118" cy="118" r="22" fill="none" stroke="#c9c6ba" stroke-width="6"/><circle cx="118" cy="118" r="38" fill="none" stroke="#c9c6ba" stroke-width="6"/><circle cx="118" cy="118" r="54" fill="none" stroke="#c9c6ba" stroke-width="6"/><circle cx="118" cy="118" r="70" fill="none" stroke="#c9c6ba" stroke-width="6"/><circle cx="118" cy="118" r="9" fill="#17150f"/><circle cx="204" cy="204" r="7" fill="#2340e8"/></g><path d="M404 132H660" stroke="#17150f" stroke-width="2.5"/><circle cx="404" cy="132" r="6" fill="#17150f"/><path d="M404 258H660" stroke="#17150f" stroke-width="2.5"/><circle cx="404" cy="258" r="6" fill="#17150f"/><path d="M404 372H660" stroke="#2340e8" stroke-width="2.5"/><circle cx="404" cy="372" r="6" fill="#2340e8"/><path d="M404 494H660" stroke="#17150f" stroke-width="2.5"/><circle cx="404" cy="494" r="6" fill="#17150f"/></svg>
+<div class="tag" style="top:20%"><b>Default settings</b><span>Met</span></div>
+<div class="tag" style="top:39.1%"><b>Access control</b><span>Partly met</span></div>
+<div class="tag gap" style="top:56.4%"><b>Software parts list</b><span>Missing</span></div>
+<div class="tag" style="top:74.8%"><b>Security updates</b><span>Met</span></div>
+</figure>
+</div></section>
+
+<section class="band" id="dates"><div class="in">
+<h2>The rules are already arriving</h2>
+<p class="lede">The Cyber Resilience Act covers most products with software or a network connection sold in the EU, from smart bulbs to industrial controllers. It applies in stages.</p>
+<div class="dates">
+<div><time datetime="2025-08-01">Aug 2025</time><h3>Radio products</h3><p>Internet-connected radio equipment must meet the cybersecurity requirements of the Radio Equipment Directive. EN 18031 is the standard series used to show it.</p></div>
+<div><time datetime="2026-09-11">Sep 2026</time><h3>Incident reporting</h3><p>Manufacturers must report actively exploited vulnerabilities and severe incidents, with an early warning within 24 hours and a fuller notification within 72.</p></div>
+<div class="next"><time datetime="2027-12-11">Dec 2027</time><h3>Everything else</h3><p>From 11 December 2027, products placed on the EU market need to meet the full Cyber Resilience Act, documents included. It also takes over from the radio cybersecurity rules.</p><small id="left"></small></div>
+</div>
+</div></section>
+
+<section class="band soft" id="how"><div class="in">
+<h2>From a folder of documents to a fix list</h2>
+<ol class="steps">
+<li><svg viewBox="0 0 240 150" aria-hidden="true"><rect width="240" height="150" rx="8" fill="#ffcf33"/><path d="M0 118H240V142a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8z" fill="#e3ac0c"/><rect x="72" y="34" width="96" height="92" rx="14" fill="#f6f4ec"/><path d="M130 34h24a14 14 0 0 1 14 14v64a14 14 0 0 1-14 14h-24z" fill="#cfccbf"/><circle cx="112" cy="74" r="20" fill="none" stroke="#17150f" stroke-width="5"/><circle cx="112" cy="74" r="6" fill="#2340e8"/><path d="M178 52a30 30 0 0 1 0 44M192 40a48 48 0 0 1 0 68" fill="none" stroke="#17150f" stroke-width="5"/></svg><h3>Describe the product</h3><p>What it does, how it connects and who uses it. That decides which rules and which risk class apply.</p></li>
+<li><svg viewBox="0 0 240 150" aria-hidden="true"><rect width="240" height="150" rx="8" fill="#ffcf33"/><g stroke="#17150f" stroke-width="3"><path d="M62 30h70v84H62z" fill="#cfccbf" transform="rotate(-9 97 72)"/><path d="M104 22h70v84h-70z" fill="#f6f4ec" transform="rotate(6 139 64)"/><path d="M46 84h50l10 12h88v54H46z" fill="#17150f"/></g><path d="M118 44l40 4M116 56l40 4M115 68l26 3" stroke="#8b8670" stroke-width="4"/></svg><h3>Upload your documents</h3><p>Send what you have. Missing or half-finished documents are part of what the check is there to find.</p></li>
+<li><svg viewBox="0 0 240 150" aria-hidden="true"><rect width="240" height="150" rx="8" fill="#ffcf33"/><path d="M56 20h104v130H56z" fill="#f6f4ec"/><path d="M72 42h72M72 58h72M72 90h72M72 106h50M72 122h60" stroke="#8b8670" stroke-width="5"/><path d="M68 68h80v13H68z" fill="#2340e8"/><circle cx="158" cy="78" r="32" fill="#fff" fill-opacity=".55" stroke="#17150f" stroke-width="7"/><path d="M181 101l30 32" stroke="#17150f" stroke-width="12"/></svg><h3>The AI checks each requirement</h3><p>Every requirement is matched to evidence in your files, with the page it came from, or marked as a gap.</p></li>
+<li><svg viewBox="0 0 240 150" aria-hidden="true"><rect width="240" height="150" rx="8" fill="#ffcf33"/><path d="M60 18h120v132H60z" fill="#f6f4ec"/><path d="M110 46h52M110 80h52M110 114h52" stroke="#8b8670" stroke-width="6"/><path d="M76 36h20v20H76zM76 104h20v20H76z" fill="#17150f"/><path d="M80 46l5 5 8-10M80 114l5 5 8-10" fill="none" stroke="#fff" stroke-width="3"/><path d="M77.500 71.500h17v17h-17z" fill="none" stroke="#2340e8" stroke-width="3" stroke-dasharray="5 3"/></svg><h3>You get the gap report</h3><p>A prioritised list of what to fix, what to write and what is already in order.</p></li>
+</ol>
+<div class="docs"><h3>Documents worth gathering</h3><ul>
+<li>Product description and intended use</li><li>Architecture or design overview</li><li>Cybersecurity risk assessment</li><li>Software parts list (SBOM)</li><li>Security test reports</li><li>Update and support policy</li><li>Vulnerability handling process</li><li>User manual and declaration of conformity</li>
+</ul></div>
+</div></section>
+
+<section class="band" id="report"><div class="in">
+<h2>A report your engineers can act on</h2>
+<p class="lede">Each finding names the clause, the evidence and the next step. Open one to see how it reads.</p>
+<div class="rep">
+<div class="rh"><div><h3>Indoor climate sensor, Wi-Fi</h3><p>8 of the findings from a gap report on the Cyber Resilience Act</p></div><div class="fil" id="fil" role="group" aria-label="Filter findings"></div></div>
+<div id="rows"></div>
+</div>
+<p class="note">Sample report. The product, documents and findings are made up to show the format.</p>
+</div></section>
+
+<section class="band blue" id="audit"><div class="in">
+<h2>AI for the reading, an engineer for the judgement</h2>
+<p class="lede">Some questions need someone who has secured real products. After the report, you can ask for an expert audit.</p>
+<div class="two cmp">
+<div><h3>Gap report</h3><ul><li>Checks your documents against each requirement</li><li>Shows the evidence, page by page</li><li>Ranks the gaps and suggests fixes</li><li>Lists the documents you still need to write</li></ul></div>
+<div><h3>Gap report with expert audit</h3><ul><li>Everything in the gap report</li><li>A security engineer reviews and corrects the findings</li><li>Your risk assessment and design choices get a human opinion</li><li>A conversation about what to fix first, and how</li></ul></div>
+</div>
+</div></section>
+
+<section class="band" id="who"><div class="in">
+<h2>Built for manufacturers without a security department</h2>
+<p class="lede">We are starting with companies of 10 to 300 people that make smaller connected products.</p>
+<ul class="kit" id="kit"></ul>
+<div class="two faq">
+<div><h3>Is the report a certificate?</h3><p>No. It is a gap assessment that helps you prepare. The manufacturer stays responsible for conformity and the CE marking, and some product classes need an independent assessment body.</p></div>
+<div><h3>Can we assess our own product?</h3><p>Often, yes. Most products fall in the default class, where the manufacturer can do the assessment. Products listed as important or critical face stricter routes, so the class is the first thing to settle.</p></div>
+<div><h3>What if we have hardly any documents?</h3><p>That is a useful place to start. The report tells you which documents the rules expect, so you know what to write first.</p></div>
+<div><h3>Can we use it today?</h3><p>We are building GapWise now and looking for the first manufacturers to work with. Get in touch and tell us about your product.</p></div>
+</div>
+</div></section>
+
+<section class="band yel" id="contact"><div class="in two">
+<div><h2>Tell us what you make</h2><p class="lede">We will reply with which rules are likely to apply and what a first check would look like.</p>
+<a class="mail" href="mailto:hello@gapwisesecurity.com?subject=Our%20product%20and%20the%20Cyber%20Resilience%20Act">hello@<wbr>gapwisesecurity.com</a></div>
+<div><h3>Helpful to include</h3><ul class="ask"><li>What the product does and who buys it</li><li>How it connects: Wi-Fi, Bluetooth, cable, app or cloud</li><li>Whether it is on sale or still in development</li><li>Which documents you already have</li></ul></div>
+</div></section>
+</main>
+<footer><div class="in"><span>© 2026 GapWise</span><span>GapWise provides gap assessments, not legal advice or certification.</span></div></footer>
+
+<script>
+{
+const D=[
+['Missing','Software parts list (SBOM)','Annex I, Part II (1)','No SBOM in the uploaded files. The architecture overview mentions three open-source libraries without versions.','Generate a machine-readable SBOM from the firmware build, covering at least the top-level dependencies.'],
+['Missing','Vulnerability disclosure policy','Annex I, Part II (5)','No policy found. The manual gives only a general support address.','Publish a disclosure policy and a dedicated contact for security reports.'],
+['Missing','End date of security support','Annex II (7)','The manual promises updates “for the life of the product” but gives no date.','Set the support period, record the reasoning in the technical file, and state the end date to buyers.'],
+['Partly','Protection from unauthorised access','Annex I, Part I (2)(d)','Architecture overview, page 6: the app needs a login. The local setup page is not mentioned.','Describe how the setup page is protected, or require a login there too.'],
+['Partly','Cybersecurity risk assessment','Annex VII (3)','Risk file, pages 2 to 5: covers electrical safety and data loss, but not attacks over the network.','Add network, update and physical access threats, and link each one to a control.'],
+['Met','Secure default settings','Annex I, Part I (2)(b)','User manual, page 12: each unit has its own password, and a factory reset is described.','No action needed.'],
+['Met','Security updates','Annex I, Part I (2)(c)','Update policy, page 3: automatic updates are on by default, and users can turn them off.','No action needed.'],
+['Met','Encrypted data in transit','Annex I, Part I (2)(e)','Architecture overview, page 8: TLS is used between the device, app and cloud.','No action needed.']];
+const lab={Missing:'Missing',Partly:'Partly met',Met:'Met'},$=i=>document.getElementById(i);
+$('rows').innerHTML=D.map((d,i)=>`<details data-s="${d[0]}"${i?'':' open'}><summary><span class="st ${d[0]}">${lab[d[0]]}</span><b>${d[1]}</b><i>${d[2]}</i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.500"/></svg></summary><dl><div><dt>What we found</dt><dd>${d[3]}</dd></div><div><dt>Next step</dt><dd>${d[4]}</dd></div></dl></details>`).join('');
+$('fil').innerHTML=['All',...Object.keys(lab)].map((k,i)=>`<button type="button" data-k="${k}" aria-pressed="${!i}">${lab[k]||k} ${i?D.filter(d=>d[0]==k).length:D.length}</button>`).join('');
+$('fil').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+for(const x of $('fil').children)x.setAttribute('aria-pressed',x==b);
+for(const r of $('rows').children)r.hidden=b.dataset.k!='All'&&r.dataset.s!=b.dataset.k};
+const K=[
+['Smart lighting','<path d="M100 26a42 42 0 0 0-24 76c6 5 8 10 8 16h32c0-6 2-11 8-16a42 42 0 0 0-24-76z" fill="#fff"/><path d="M100 26a42 42 0 0 1 24 76c-6 5-8 10-8 16h-16z" fill="#e4e1d5"/><path d="M84 122h32v24a10 10 0 0 1-10 10H94a10 10 0 0 1-10-10z" fill="#17150f"/><path d="M84 132h32M84 143h32" stroke="#8b8670" stroke-width="3"/><path d="M90 84l10-14 10 14" fill="none" stroke="#2340e8" stroke-width="4"/>'],
+['Sensors and thermostats','<circle cx="100" cy="92" r="58" fill="#fff"/><path d="M100 34a58 58 0 0 1 0 116z" fill="#e4e1d5"/><circle cx="100" cy="92" r="42" fill="#17150f"/><path d="M74 112a32 32 0 1 1 52 0" fill="none" stroke="#fff" stroke-width="6"/><path d="M100 92l16-20" stroke="#ffcf33" stroke-width="6"/><circle cx="100" cy="92" r="6" fill="#ffcf33"/>'],
+['Gateways and routers','<path d="M60 92V36M140 92V36" stroke="#17150f" stroke-width="9" stroke-linecap="round"/><rect x="34" y="88" width="132" height="52" rx="10" fill="#fff"/><path d="M34 118h132v12a10 10 0 0 1-10 10H44a10 10 0 0 1-10-10z" fill="#e4e1d5"/><circle cx="56" cy="106" r="5" fill="#2340e8"/><circle cx="74" cy="106" r="5" fill="#17150f"/><circle cx="92" cy="106" r="5" fill="#17150f"/><path d="M46 140h14v8H46zM140 140h14v8h-14z" fill="#17150f"/>'],
+['Pumps and motor controllers','<path d="M118 70h54v44h-54z" fill="#17150f"/><path d="M130 70v44M142 70v44M154 70v44" stroke="#5d594c" stroke-width="4"/><circle cx="82" cy="94" r="44" fill="#fff"/><path d="M82 50a44 44 0 0 1 0 88z" fill="#e4e1d5"/><path d="M66 30h32v26H66z" fill="#17150f"/><circle cx="82" cy="94" r="20" fill="#2340e8"/><path d="M82 80v28M68 94h28" stroke="#fff" stroke-width="5"/><path d="M50 138h116v12H50z" fill="#17150f"/>'],
+['Industrial control panels','<rect x="44" y="30" width="112" height="124" rx="8" fill="#fff"/><path d="M100 30h48a8 8 0 0 1 8 8v108a8 8 0 0 1-8 8h-48z" fill="#e4e1d5"/><rect x="58" y="44" width="84" height="46" rx="4" fill="#17150f"/><path d="M66 76l16-14 14 8 18-16 18 10" fill="none" stroke="#ffcf33" stroke-width="4"/><circle cx="72" cy="118" r="12" fill="#17150f"/><circle cx="102" cy="118" r="12" fill="#17150f"/><circle cx="132" cy="118" r="12" fill="#2340e8"/>']];
+$('kit').innerHTML=K.map(k=>`<li><svg viewBox="0 0 200 180" aria-hidden="true">${k[1]}</svg>${k[0]}</li>`).join('');
+const n=Math.ceil((new Date(2027,11,11)-new Date())/864e5);
+if(n>0)$('left').textContent=n+(n==1?' day':' days')+' from today';
+}
+</script>
+</body>
+</html>
