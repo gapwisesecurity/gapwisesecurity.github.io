@@ -99,6 +99,13 @@ dt{font-weight:700;font-size:15px}dd{margin:2px 0 0}
 .faq>div{border-top:2px solid var(--ink);padding-top:18px}
 .faq{row-gap:36px}
 
+.team{margin-top:clamp(32px,4vw,56px)}
+.team article{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:28px;align-items:start}
+.team img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.team h3{font-size:30px}.team b{display:block;margin:4px 0 12px}
+.li{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:10px;font-weight:700;text-underline-offset:4px}
+.team .li{margin-right:22px}.li svg{width:24px;height:24px;color:var(--blue)}.li:hover{color:var(--blue)}
+
 .mail{font:800 clamp(24px,3.3vw,42px)/1.1 Head,Arial,sans-serif;display:inline-block;margin-top:28px;text-decoration-thickness:3px;text-underline-offset:8px;overflow-wrap:anywhere}
 .mail:hover{color:var(--blue)}
 .ask{margin:0;padding:0;list-style:none}
@@ -106,10 +113,11 @@ dt{font-weight:700;font-size:15px}dd{margin:2px 0 0}
 footer{background:var(--y);padding:0 max(5vw,16px) 32px}
 footer .in{border-top:2px solid var(--ink);padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;font-size:15px}
 
+@media(max-width:1080px){.team article{grid-template-columns:minmax(0,1fr)}.team img{max-width:240px}}
 @media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}.kit{gap:12px}.kit li{font-size:15px}}
 @media(max-width:680px){
 .hero .in,.two,.docs,.dates{grid-template-columns:minmax(0,1fr)}
-.dates{gap:32px}nav{gap:0 18px}nav a{font-size:16px}
+.dates{gap:32px}nav{gap:0 11px}nav a{font-size:15.5px;white-space:nowrap}
 .docs ul{columns:1}
 summary{grid-template-columns:92px minmax(0,1fr) 16px;gap:4px 14px}summary i{grid-column:2;grid-row:2}summary svg{grid-column:3;grid-row:1}
 dl{grid-template-columns:minmax(0,1fr);padding-left:16px}
@@ -121,7 +129,7 @@ dl{grid-template-columns:minmax(0,1fr);padding-left:16px}
 <body>
 <header><div class="in">
 <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M24.2 8A11.5 11.5 0 1 0 27.5 17H17" fill="none" stroke="#17150f" stroke-width="5"/><circle cx="27.6" cy="11.6" r="3" fill="#2340e8"/></svg>GapWise</a>
-<nav aria-label="Main"><a href="#products">Products</a><a href="#how">How it works</a><a href="#report">Sample report</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><a href="#products">Products</a><a href="#how">How it works</a><a href="#report">Sample report</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main id="top">
@@ -205,6 +213,15 @@ dl{grid-template-columns:minmax(0,1fr);padding-left:16px}
 <div><h3>Can we assess our own product?</h3><p>Often, yes. Most products fall in the default class, where the manufacturer can do the assessment. Products listed as important or critical face stricter routes, so the class is the first thing to settle.</p></div>
 <div><h3>What if we have hardly any documents?</h3><p>That is a useful place to start. The report tells you which documents the rules expect, so you know what to write first.</p></div>
 <div><h3>Can we use it today?</h3><p>We are building the agent now and looking for the first manufacturers to work with. Get in touch and tell us about your product.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="team"><div class="in">
+<h2>Our team</h2>
+<p class="lede">Two founders who bring product security and AI together.</p>
+<div class="two team">
+<article><img src="team/basit.jpg" width="480" height="480" alt="Basit Syed"><div><h3>Basit Syed</h3><b>Co-founder, Head of Security</b><p>Product security leader who heads product and application security at a global industrial manufacturer, and was a security lead at Nokia before that. Certified CISSP, CISM and ISO 27001 Lead Implementer, with an IEC 62443 certificate.</p><a class="li" href="https://www.linkedin.com/in/basitsyed" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="currentColor"/><path d="M5.500 10h3v8.500h-3zM10.500 10h2.900v1.200c.5-.8 1.500-1.450 2.800-1.450 2.500 0 3.300 1.600 3.300 4v4.750h-3v-4.300c0-1.100-.3-1.900-1.400-1.900s-1.600.8-1.600 1.900v4.300h-3z" fill="#fff"/><circle cx="7" cy="7.200" r="1.700" fill="#fff"/></svg>Basit on LinkedIn</a></div></article>
+<article><img src="team/ikram.jpg" width="400" height="400" alt="Ikram Ul Haq"><div><h3>Ikram Ul Haq</h3><b>Co-founder, Head of AI</b><p>Machine learning engineer with more than six years of experience. Led a team at Nokia building a generative AI platform that searches documents and runs AI agents. Holds an Erasmus Mundus master’s in data-intensive intelligent software systems.</p><a class="li" href="https://www.linkedin.com/in/ulhaqi12" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="currentColor"/><path d="M5.500 10h3v8.500h-3zM10.500 10h2.900v1.200c.5-.8 1.500-1.450 2.800-1.450 2.500 0 3.300 1.600 3.300 4v4.750h-3v-4.300c0-1.100-.3-1.900-1.400-1.900s-1.600.8-1.600 1.900v4.300h-3z" fill="#fff"/><circle cx="7" cy="7.200" r="1.700" fill="#fff"/></svg>Ikram on LinkedIn</a><a class="li" href="https://ulhaqi12.github.io/" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="currentColor"/><g fill="none" stroke="#fff" stroke-width="1.600"><circle cx="12" cy="12" r="7.200"/><ellipse cx="12" cy="12" rx="3" ry="7.200"/><path d="M4.800 12h14.400"/></g></svg>Portfolio</a></div></article>
 </div>
 </div></section>
 
